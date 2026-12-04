@@ -17,9 +17,9 @@ Brownout detector was triggered
 ets Jun  8 2016 00:22:57
 ```
 
-
 # Software requirements
-esp-idf ver4.1 or later.   
+ESP-IDF V5.0 or later.   
+ESP-IDF V4.4 release branch reached EOL in July 2024.   
 
 # Hardware requirements
 M5Stack
