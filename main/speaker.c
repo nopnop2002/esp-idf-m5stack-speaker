@@ -158,7 +158,7 @@ void speaker(void *pvParameters)
 
 	while(1) {
 		xQueueReceive(xQueueSound, &soundBuf, portMAX_DELAY);
-		ESP_LOGI(pcTaskGetName(0),"soundBuf.command=%d", soundBuf.command);
+		ESP_LOGI(pcTaskGetName(NULL),"soundBuf.command=%d", soundBuf.command);
 		if (soundBuf.command == SOUND_BEEP) {
 			if (speaker_status(&speaker)) {
 				speaker_mute(&speaker);
